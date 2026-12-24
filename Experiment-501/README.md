@@ -6,8 +6,8 @@
 
 | **Item** | **Details** |
 |---|---|
-| Name | Sivaarunmani G K|
-| Register Number |212224060254 |
+| Name | Monish J |
+| Register Number |21223060171 |
 | Project Title | Smart Street Light Automation Using LDR and PIR Sensors |
 | Target Platform | Raspberry Pi 4 – QNX Neutrino RTOS 8.0 |
 
